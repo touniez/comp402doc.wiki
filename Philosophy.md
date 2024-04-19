@@ -1,14 +1,13 @@
-Chapter�2.�Getting Started
+Chapter 2. Getting Started
 
-[Prev](Chapter1.md)�
+[Prev](https://github.com/touniez/comp402doc/wiki/Chapter-2)
 
-�
 
-�[Next](ch02s02.html)
+[Next](ch02s02.html)
 
 * * *
 
-Chapter�2.�Getting Started
+Chapter 2. Getting Started
 --------------------------
 
 **Table of Contents**
@@ -34,14 +33,13 @@ The rest of this chapter will walk you through downloading and running DrJava, b
 
 * * *
 
-[Prev](ch01.html)�
+[Prev](https://github.com/touniez/comp402doc/wiki/Chapter-2)
 
-�
 
-�[Next](ch02s02.html)
+[Next](ch02s02.html)
 
-Chapter�1.�Introduction�
+Chapter 1. Introduction
 
 [Home](index.html)
 
-�Downloading DrJava
+Downloading DrJava
