@@ -9,7 +9,7 @@ Chapter 2. Getting Started
 
 **Table of Contents**
 
-[Philosophy](ch02.html#gs-philosophy)
+[Philosophy](https://github.com/touniez/comp402doc/wiki/Philosophy)
 
 [Downloading DrJava](ch02s02.html)
 
