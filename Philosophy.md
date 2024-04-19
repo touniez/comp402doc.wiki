@@ -33,9 +33,9 @@ The rest of this chapter will walk you through downloading and running DrJava, b
 
 * * *
 
-[Prev](https://github.com/touniez/comp402doc/wiki/Chapter-2)<div align="right">[Next](https://github.com/touniez/comp402doc/wiki/Chapter-2)</div>
+<div align="center">[Prev](https://github.com/touniez/comp402doc/wiki/Chapter-2)                                        [Next](https://github.com/touniez/comp402doc/wiki/Chapter-2)</div>
 
-Chapter 1. Introduction <div align="right">Downloading DrJava</div>
+<div align="center">Chapter 1. Introduction                                        Downloading DrJava</div>
 
 [Home](index.html)
 
