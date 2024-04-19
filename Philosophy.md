@@ -33,7 +33,7 @@ The rest of this chapter will walk you through downloading and running DrJava, b
 
 * * *
 
-[Prev](https://github.com/touniez/comp402doc/wiki/Chapter-2)<p align="right">[Next](https://github.com/touniez/comp402doc/wiki/Chapter-2)</p>
+[Prev](https://github.com/touniez/comp402doc/wiki/Chapter-2)<div align="right">[Next](https://github.com/touniez/comp402doc/wiki/Chapter-2)</div>
 
 Chapter 1. Introduction
 
