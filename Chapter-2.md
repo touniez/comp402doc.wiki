@@ -1,16 +1,10 @@
-Chapter�2.�Getting Started
+[Prev](Chapter1.md)
 
-Chapter�2.�Getting Started
-
-[Prev](Chapter1.md)�
-
-�
-
-�[Next](ch02s02.html)
+[Next](ch02s02.html)
 
 * * *
 
-Chapter�2.�Getting Started
+Chapter 2. Getting Started
 --------------------------
 
 **Table of Contents**
