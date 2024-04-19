@@ -1,4 +1,4 @@
-[Prev](Chapter1.md)
+[Prev](Chapter 1)
 
 [Next](ch02s02.html)
 
