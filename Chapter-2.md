@@ -1,4 +1,4 @@
-[Prev](Chapter1)
+[Prev](https://github.com/touniez/comp402doc/wiki/Chapter-1)
 
 [Next](ch02s02.html)
 
