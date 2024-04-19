@@ -36,7 +36,7 @@ The rest of this chapter will walk you through downloading and running DrJava, b
 [Prev](https://github.com/touniez/comp402doc/wiki/Chapter-2)
 
 
-[Next](ch02s02.html)
+<div style="text-align: right"> [Next](ch02s02.html) </div>
 
 Chapter 1. Introduction
 
