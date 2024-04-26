@@ -2,7 +2,7 @@
 [Chapter 2: Getting Started](https://github.com/touniez/comp402doc/wiki/Chapter-2:-Getting-Started)
 - [Philosophy]()
 - Downloading DrJava
-- - Running DrJava
+ - Running DrJava
 - System Requirements
 - License
 
