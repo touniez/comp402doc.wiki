@@ -1,0 +1,1 @@
+The Functional Java language level roughly corresponds to the old [Intermediate Level](https://drjava.sourceforge.net/docs/user/ch08s05.html). More details to follow.
