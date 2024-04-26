@@ -1,5 +1,3 @@
-Java API Javadoc
-
 If you have access to the Java API Javadoc pages, DrJava allows you to
 quickly open a Javadoc page for a class: With the "Open Java API
 Javadoc" item in the Tools menu (bound to Shift+F6), you can open a
