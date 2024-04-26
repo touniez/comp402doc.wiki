@@ -4,7 +4,7 @@
 - [Downloading DrJava](https://github.com/touniez/comp402doc/wiki/Downloading-DrJava)  
 - [Running DrJava](https://github.com/touniez/comp402doc/wiki/Running-DrJava)  
 - [System Requirements](https://github.com/touniez/comp402doc/wiki/System-Requirements)  
-- [License](https://github.com/touniez/comp402doc/wiki/License)  
+- [License](https://github.com/touniez/comp402doc/wiki/License)  \
 [Chapter 3: Editing Programs](https://github.com/touniez/comp402doc/wiki/Chapter-3:-Editing-Programs)  
 - [Definitions Pane](https://github.com/touniez/comp402doc/wiki/Definitions-Pane)  
 - [Multiple Documents](https://github.com/touniez/comp402doc/wiki/Multiple-Documents)  
