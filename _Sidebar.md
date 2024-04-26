@@ -1,6 +1,6 @@
 1. [Introduction](https://github.com/touniez/comp402doc/wiki/Chapter-1:-Introduction)
 [Chapter 2: Getting Started](https://github.com/touniez/comp402doc/wiki/Chapter-2:-Getting-Started)
-[- Philosophy]()
+- [Philosophy]()
 - Downloading DrJava
 - Running DrJava
 - System Requirements
