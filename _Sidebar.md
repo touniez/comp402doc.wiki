@@ -86,7 +86,7 @@ Programs](https://github.com/touniez/comp402doc/wiki/Chapter-6:-Compiling-Progra
   - [Font Options](https://github.com/touniez/comp402doc/wiki/Font-Options)  
   - [Color Options](https://github.com/touniez/comp402doc/wiki/Color-Options)  
   - [Window Positions](https://github.com/touniez/comp402doc/wiki/Window-Positions)  
-  - Key Bindings](https://github.com/touniez/comp402doc/wiki/Key-Bindings)  
+  - [Key Bindings](https://github.com/touniez/comp402doc/wiki/Key-Bindings)  
   - [Compiler Options](https://github.com/touniez/comp402doc/wiki/Compiler-Options)  
   - [Interactions Pane](https://github.com/touniez/comp402doc/wiki/Interactions-Pane)  
   - [Debugger](https://github.com/touniez/comp402doc/wiki/Debugger)  
